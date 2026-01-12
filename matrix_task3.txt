@@ -1,0 +1,11 @@
+1. mkdir linux_lesson
+2. cd ../../etc && ls *.conf
+3. cd ../home/ulvirasulow && echo "HELLO, DATA ENGINEERS!" > DE.txt && cat DE.txt
+4. mkdir backup && cp DE.txt backup/DE_backup.txt
+5. mkdir green && cd green
+   nano sun.txt sky.txt
+   cat sky.txt >> sun.txt && cat sun.txt >> sky.txt
+6. rm -rf backup/
+7. grep root /etc/passwd
+8. rm text.txt || echo "bele fayl yoxdu"
+9. ls c*a*.conf
